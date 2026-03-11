@@ -1,0 +1,67 @@
+<! DOCTYPE HTML>
+<HTML lang="es">
+<HEAD>
+<TITLE>El padrino</TITLE> 
+</HEAD>
+
+<Body> 
+<video src="videoplayback.mp4" id=vi width="100%" autoplay="true" controls >
+</video>  
+    
+<BUTTON onclick= "velocidad(0)" type="button">pausa</BUTTON>    
+<BUTTON onclick= "velocidad(1)" type="button">play</BUTTON>
+<BUTTON onclick= "velocidad(0.5)" type="button">x1</BUTTON>
+<BUTTON onclick= "velocidad(2)" type="button">x2</BUTTON>
+<BUTTON onclick= "velocidad(4)" type="button">x4</BUTTON>
+    
+<script>
+
+var video = document.getElementById("vi");
+
+function velocidad(v){
+
+if(v==0){
+video.pause();}
+
+if(v==1){
+video.play();}
+
+if(v==2){
+video.playbackRate = 1;}
+
+if(v==3){
+video.playbackRate = 2;}
+
+if(v==4){
+video.playbackRate = 4;}
+
+}
+   </script>
+    
+<form action="" name="formulario" onsubmit="leernumeros(); return false">
+<input type="text" size="4" value="1" name="numero1">
+<input type="text" size="4" value="1" name="numero2">
+<input type="submit" value="contar peliculas">
+</form>
+    
+ <script>
+function leernumeros()
+{
+    sumar(formulario.numero1.value, formulario.numero2.value);
+}
+function sumar(a,b)
+{var sum=Number(a)+Number(b);
+ alert(sum);
+}
+    </script>   
+    
+    
+    
+
+ 
+
+
+    
+    
+</Body>
+</HTML>
